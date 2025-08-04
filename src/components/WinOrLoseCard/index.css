@@ -1,0 +1,53 @@
+.win-lose-card {
+  background-color: #ffffff33;
+  border-radius: 20px;
+  border: 2px solid #ffffff30;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  max-width: 800px;
+  color: #3d3d3d;
+}
+
+.score-info {
+  text-align: center;
+  flex: 1;
+}
+
+.result {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.score-label {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.score-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffce27;
+}
+
+.play-again-btn {
+  margin-top: 20px;
+  background-color: #ffce27;
+  color: #3d3d3d;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.play-again-btn:hover {
+  background-color: #e6b800;
+}
+
+.result-img {
+  width: 200px;
+  margin-left: 30px;
+}

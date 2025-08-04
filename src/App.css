@@ -1,0 +1,25 @@
+@media (max-width: 768px) {
+  .win-lose-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .result-img {
+    margin: 20px 0 0 0;
+    width: 150px;
+  }
+
+  .emoji-img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .score {
+    font-size: 16px;
+  }
+
+  .logo-text {
+    font-size: 20px;
+  }
+}

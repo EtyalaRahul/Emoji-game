@@ -1,0 +1,20 @@
+.emoji-item {
+  margin: 15px;
+}
+
+.emoji-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.emoji-img {
+  width: 100px;
+  height: 100px;
+  transition: transform 0.2s;
+}
+
+.emoji-img:hover {
+  transform: scale(1.1);
+}
